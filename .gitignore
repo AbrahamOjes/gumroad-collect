@@ -10,7 +10,6 @@
 .bundle
 .byebug_history
 .DS_Store
-.env
 .env.*.local
 .foreman
 .idea
@@ -60,3 +59,6 @@ docker/local-nginx/certs/*.key
 lib/GeoIP2-City.mmdb
 nomad/
 docs/ssh.md
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
